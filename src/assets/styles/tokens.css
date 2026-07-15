@@ -1,0 +1,46 @@
+:root {
+  /* ── Color ──────────────────────────────────────────────
+     참고 사이트(아트페스티벌 서울)의 굵은 컬러블록 감각을,
+     '서울색(Seoul Red)'을 시그니처로 재해석했다.
+     따뜻한 종이 질감의 배경(surface) 위에 서울레드 포인트. */
+  --color-primary: #c81e3a;       /* Seoul Red — 시그니처 포인트 */
+  --color-primary-ink: #8f1329;   /* hover/active */
+  --color-primary-tint: #fdeef0;  /* 옅은 배경(배지·hover면) */
+  --color-navy: #1b2439;          /* 헤더/푸터 다크 섹션 */
+  --color-gold: #e8b84b;          /* 카운트·강조 뱃지 */
+
+  --color-bg: #ffffff;
+  --color-surface: #faf7f2;       /* 따뜻한 종이 톤 */
+  --color-border: #e8e2da;
+  --color-text: #1c1b1a;
+  --color-muted: #726c66;
+  --color-danger: #d64545;
+
+  /* ── Radius / Shadow ─────────────────────────────────── */
+  --radius-sm: 6px;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --shadow-sm: 0 1px 3px rgba(28, 27, 26, 0.06);
+  --shadow: 0 8px 24px rgba(28, 27, 26, 0.08);
+  --shadow-lg: 0 16px 40px rgba(28, 27, 26, 0.14);
+
+  /* ── Spacing ─────────────────────────────────────────── */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+  --space-6: 64px;
+
+  /* ── Type ────────────────────────────────────────────── */
+  --font: "Pretendard", system-ui, -apple-system, "Malgun Gothic", sans-serif;
+  --fs-display: clamp(2.2rem, 5vw, 3.6rem);
+  --fs-h1: clamp(1.6rem, 3vw, 2.2rem);
+  --fs-h2: 1.375rem;
+  --fs-body: 1rem;
+  --fs-sm: 0.875rem;
+  --fs-xs: 0.75rem;
+
+  --maxw: 1180px;
+  --header-h: 64px;
+}
