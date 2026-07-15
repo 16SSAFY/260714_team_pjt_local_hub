@@ -12,6 +12,9 @@ function loadSdk() {
   if (sdkPromise) return sdkPromise
 
   const key = import.meta.env.VITE_KAKAO_MAP_KEY
+  console.log(import.meta.env)
+  console.log(key)
+
   if (!key) return Promise.reject(new Error('Kakao Maps JavaScript 키가 설정되지 않았습니다.'))
 
   sdkPromise = new Promise((resolve, reject) => {
